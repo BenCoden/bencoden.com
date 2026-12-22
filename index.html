@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BenCoden · Software side projects</title>
+<meta name="description" content="Software side projects by BenCoden: Markdown Read Aloud for VS Code, Typewright, and more.">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f5f1;
+    --surface: #ffffff;
+    --ink: #17191c;
+    --muted: #5d6168;
+    --line: #dedcd5;
+    --accent: #1e4f9c;
+    --live: #1f7a4d;
+    --live-bg: #e3f1e9;
+    --wip: #8a5a00;
+    --wip-bg: #f6ecd6;
+    --sans: "General Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121416;
+      --surface: #1a1d20;
+      --ink: #e8e7e3;
+      --muted: #9a9ea5;
+      --line: #2c3035;
+      --accent: #7fa8f0;
+      --live: #6fd3a0;
+      --live-bg: #16302a;
+      --wip: #e7b85c;
+      --wip-bg: #33290f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 400 16px/1.6 var(--sans);
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: clamp(56px, 12vw, 120px) 0 clamp(32px, 6vw, 56px); }
+  .handle {
+    font: 500 13px/1 var(--mono);
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin: 0 0 20px;
+  }
+  .handle a { color: inherit; text-decoration: none; }
+  .handle a:hover { color: var(--accent); }
+  h1 {
+    font-weight: 600;
+    font-size: clamp(36px, 7vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+    max-width: 14ch;
+  }
+  .lede { color: var(--muted); max-width: 56ch; margin: 0; }
+
+  .section-label {
+    font: 500 12px/1 var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--line);
+    margin: 0 0 8px;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .project {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: 24px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .mark {
+    width: 64px; height: 64px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    display: grid; place-items: center;
+    overflow: hidden;
+  }
+  .mark img { width: 100%; height: 100%; display: block; }
+  .mark span { font: 500 22px/1 var(--mono); color: var(--accent); }
+  .title-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; margin-bottom: 6px; }
+  h2 { font-size: 22px; font-weight: 600; letter-spacing: -0.01em; margin: 0; }
+  .status {
+    font: 500 12px/1 var(--mono);
+    padding: 5px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .status.live { color: var(--live); background: var(--live-bg); }
+  .status.wip { color: var(--wip); background: var(--wip-bg); }
+  .kind { font: 400 13px/1.4 var(--mono); color: var(--muted); margin: 0 0 12px; }
+  .project p.summary { margin: 0 0 12px; max-width: 62ch; }
+  .project ul { margin: 0 0 16px; padding-left: 18px; max-width: 62ch; }
+  .project li { margin: 4px 0; }
+  .project ul.stack { padding: 0; }
+  .stack { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; padding: 0; list-style: none; }
+  .stack li {
+    font: 400 12px/1 var(--mono);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 6px 8px;
+    margin: 0;
+  }
+  .links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; font-weight: 500; }
+
+  footer {
+    padding: 40px 0 64px;
+    color: var(--muted);
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  footer a { color: inherit; }
+
+  @media (max-width: 560px) {
+    .project { grid-template-columns: 1fr; gap: 16px; }
+    .mark { width: 48px; height: 48px; border-radius: 11px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="handle"><a href="https://github.com/BenCoden">github.com/BenCoden</a></p>
+    <h1>Software side projects</h1>
+    <p class="lede">Small tools I build for my own work as a .NET engineer, then share. Most are developer utilities for reading, typing and working faster in Windows and VS Code.</p>
+  </header>
+
+  <main>
+    <h2 class="section-label"><span>Projects</span><span>2</span></h2>
+
+    <article class="project" id="markdown-read-aloud">
+      <div class="mark"><img src="mra-icon.png" alt="" width="64" height="64"></div>
+      <div>
+        <div class="title-row">
+          <h2>Markdown Read Aloud</h2>
+          <span class="status live">Pre-release 0.1.8</span>
+        </div>
+        <p class="kind">VS Code extension · Windows</p>
+        <p class="summary">Click any paragraph in a Markdown file and VS Code reads it aloud from there, using free Microsoft Edge neural voices. Built for getting through long AI-generated answers quickly.</p>
+        <ul>
+          <li>Click-to-read, or Alt+click to read a single block</li>
+          <li>Floating play, pause, skip and speed toolbar</li>
+          <li>Works from the Markdown preview too</li>
+          <li>Coming next: plain-English reading of C# and XML code blocks, and opt-in ElevenLabs voices with strict spending limits</li>
+        </ul>
+        <ul class="stack" aria-label="Built with">
+          <li>TypeScript</li><li>VS Code API</li><li>Edge TTS</li><li>esbuild</li>
+        </ul>
+        <div class="links">
+          <a href="https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown">Marketplace</a>
+          <a href="https://github.com/BenCoden/markdown-read-aloud">Source</a>
+          <a href="https://github.com/BenCoden/markdown-read-aloud/blob/main/ROADMAP.md">Roadmap</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project" id="typewright">
+      <div class="mark"><span aria-hidden="true">Tw</span></div>
+      <div>
+        <div class="title-row">
+          <h2>Typewright</h2>
+          <span class="status wip">In development</span>
+        </div>
+        <p class="kind">Self-hosted web app · Docker</p>
+        <p class="summary">A local-first typing trainer for the books you already own. Import EPUB, PDF, Markdown, HTML or plain text and type through it with the book's structure intact.</p>
+        <ul>
+          <li>Prose kept as whole paragraphs, code listings typed exactly, figures shown inline</li>
+          <li>Words-per-minute and per-character accuracy tracking</li>
+          <li>No account, no sync and no telemetry; everything stays on your machine</li>
+        </ul>
+        <ul class="stack" aria-label="Built with">
+          <li>TypeScript</li><li>React</li><li>Express</li><li>Vite</li><li>Docker</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/BenCoden/typewright">Source</a>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <span>Updated December 22, 2026</span>
+    <a href="https://github.com/BenCoden">GitHub</a>
+  </footer>
+</div>
+</body>
+</html>
