@@ -127,6 +127,33 @@
   }
   .links { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; font-weight: 500; }
 
+  .support {
+    margin: 48px 0 0;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+  }
+  .support h2 { font-size: 18px; margin: 0 0 4px; }
+  .support p { margin: 0; color: var(--muted); max-width: 52ch; }
+  .support-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 600 15px/1 var(--sans);
+    padding: 12px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .btn.coffee { background: #ffdd00; border-color: #ffdd00; color: #17191c; }
+  .btn:hover { filter: brightness(0.96); text-decoration: none; }
+
   footer {
     padding: 40px 0 64px;
     color: var(--muted);
@@ -204,11 +231,20 @@
         </div>
       </div>
     </article>
+    <section class="support" id="support" aria-labelledby="support-title">
+      <div>
+        <h2 id="support-title">Support these projects</h2>
+        <p>Everything here is free and open source. If a tool saves you time, a coffee helps keep the side projects going.</p>
+      </div>
+      <div class="support-links">
+        <a class="btn coffee" href="https://buymeacoffee.com/bencoden"><span aria-hidden="true">&#9749;</span> Buy me a coffee</a>
+      </div>
+    </section>
   </main>
 
   <footer>
     <span>Updated December 23, 2026</span>
-    <a href="https://github.com/BenCoden">GitHub</a>
+    <span><a href="https://buymeacoffee.com/bencoden">Buy me a coffee</a> · <a href="https://github.com/BenCoden">GitHub</a></span>
   </footer>
 </div>
 </body>
