@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Read Aloud: text to speech for Markdown in VS Code</title>
+<meta name="description" content="A free VS Code extension for Windows that reads Markdown, AI chat replies, C# and XML aloud. Click a paragraph and it reads on from there with neural voices.">
+<link rel="canonical" href="https://bencoden.com/markdown-read-aloud/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BenCoden">
+<meta property="og:title" content="Markdown Read Aloud: text to speech for Markdown in VS Code">
+<meta property="og:description" content="A free VS Code extension for Windows that reads Markdown, AI chat replies, C# and XML aloud. Click a paragraph and it reads on from there with neural voices.">
+<meta property="og:url" content="https://bencoden.com/markdown-read-aloud/">
+<meta property="og:image" content="https://bencoden.com/images/og-markdown-read-aloud.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bencoden.com/markdown-read-aloud/#app",
+   "name": "Markdown Read Aloud",
+   "description": "A free VS Code extension for Windows that reads Markdown, AI chat replies, C# and XML aloud. Click a paragraph and it reads on from there with neural voices.",
+   "url": "https://bencoden.com/markdown-read-aloud/",
+   "applicationCategory": "DeveloperApplication",
+   "operatingSystem": "Windows",
+   "image": "https://bencoden.com/images/og-markdown-read-aloud.png",
+   "license": "https://opensource.org/license/mit",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://bencoden.com/#ben"
+   },
+   "sameAs": [
+    "https://github.com/BenCoden/markdown-read-aloud",
+    "https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown"
+   ],
+   "softwareRequirements": "Visual Studio Code 1.95 or newer",
+   "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bencoden.com/#ben",
+   "name": "Ben Fillipucci",
+   "alternateName": "BenCoden",
+   "url": "https://bencoden.com/",
+   "sameAs": [
+    "https://github.com/BenCoden",
+    "https://www.linkedin.com/in/bfillipucci",
+    "https://marketplace.visualstudio.com/publishers/bencoden"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BenCoden",
+     "item": "https://bencoden.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Markdown Read Aloud",
+     "item": "https://bencoden.com/markdown-read-aloud/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page">
+<div class="wrap">
+  <header>
+    <p class="handle"><a href="/">bencoden.com</a></p>
+    <h1><img src="/mra-icon.png" alt="" width="56" height="56">Markdown Read Aloud</h1>
+    <p class="lede">Markdown Read Aloud is a free, open source VS Code extension that reads Markdown aloud. Click any paragraph and it reads from there to the end. It also turns C# and XML code blocks into plain English.</p>
+    <div class="links">
+      <a href="https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown">Install from the Marketplace</a>
+      <a href="https://github.com/BenCoden/markdown-read-aloud">Source on GitHub</a>
+      <a href="https://github.com/BenCoden/markdown-read-aloud/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/BenCoden/markdown-read-aloud/issues">Report a problem</a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Reads Markdown files, the Markdown preview, Claude Code plans and Claude Code chats</li>
+        <li>A toolbar to play, pause, skip and change speed from 0.5× to 2.5×</li>
+        <li>C# blocks as a short summary, as signatures, or in full: “If order is null: Return false.”</li>
+        <li>XML, XAML, XSD and csproj blocks as a summary or in full</li>
+        <li>A pronunciation list for words such as JSON, SQL and C#, plus your own</li>
+        <li>Copy any block as Markdown while it keeps reading</li>
+        <li>Passwords, keys and tokens are read as “hidden” when the name next to them gives them away</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <p>In VS Code, open the Extensions view, search for <strong>Markdown Read Aloud</strong> by BenCoden and click Install. It is a pre-release for now. Or run this:</p>
+      <pre>code --install-extension bencoden.text-to-speech-for-markdown --pre-release</pre>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <h3>Is it free?</h3>
+      <p>Yes. The extension is free and open source under the MIT license. It uses the free Microsoft Edge voices, so you don’t need an account or an API key.</p>
+      <h3>Does it send my text anywhere?</h3>
+      <p>Yes, the text you play goes to Microsoft’s Edge text-to-speech service, which makes the audio. Values recognized as passwords or keys are left out. The audio is kept on your computer, and there is no telemetry.</p>
+      <h3>Does it work offline?</h3>
+      <p>Only for text you have already played, because that audio is saved. New text needs an internet connection.</p>
+      <h3>Can it read AI answers aloud?</h3>
+      <p>Yes. It opens Claude Code chats and plans and reads new replies as they arrive. You can also copy a reply from any AI chat and use Read Clipboard.</p>
+      <h3>Does it work on a Mac or Linux?</h3>
+      <p>Not yet. It is for Windows only.</p>
+    </section>
+
+    <section>
+      <h2>Other projects</h2>
+      <div class="other">
+        <a href="/code-tasks/">Code Tasks</a>
+        <a href="/code-notes-map/">Code Notes &amp; Map</a>
+        <a href="/typewright/">Typewright</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><a href="/">All projects</a></span>
+    <span><a href="https://buymeacoffee.com/bencoden">Buy me a coffee</a> · <a href="https://github.com/sponsors/BenCoden">Sponsor</a> · <a href="https://github.com/BenCoden">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>

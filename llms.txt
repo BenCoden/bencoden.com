@@ -1,0 +1,43 @@
+# BenCoden
+
+> Free, open source developer tools by Ben Fillipucci: three VS Code extensions and a self-hosted typing trainer.
+
+## Markdown Read Aloud
+
+Markdown Read Aloud is a free, open source VS Code extension that reads Markdown aloud. Click any paragraph and it reads from there to the end. It also turns C# and XML code blocks into plain English.
+
+- [Details](https://bencoden.com/markdown-read-aloud/)
+- [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown): extension ID `bencoden.text-to-speech-for-markdown`, pre-release
+- [Source](https://github.com/BenCoden/markdown-read-aloud)
+- [README](https://raw.githubusercontent.com/BenCoden/markdown-read-aloud/main/README.md)
+- Runs on: Windows
+
+## Code Tasks
+
+Code Tasks is a free, open source VS Code extension that finds TODO, FIXME, BUG, HACK and NOTE comments and Markdown checkboxes in your workspace, lists them in a tree and highlights them in the editor.
+
+- [Details](https://bencoden.com/code-tasks/)
+- [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=bencoden.code-tasks): extension ID `bencoden.code-tasks`, pre-release
+- [Source](https://github.com/BenCoden/code-tasks)
+- [README](https://raw.githubusercontent.com/BenCoden/code-tasks/master/README.md)
+- Runs on: Windows, macOS, Linux
+
+## Code Notes & Map
+
+Code Notes & Map is a free, open source VS Code extension that pins sticky notes to your code, shows the classes and methods in the open file as a map, and helps you review what changed in Git.
+
+- [Details](https://bencoden.com/code-notes-map/)
+- [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map): extension ID `bencoden.code-notes-map`, pre-release
+- [Source](https://github.com/BenCoden/code-notes-map)
+- [README](https://raw.githubusercontent.com/BenCoden/code-notes-map/main/README.md)
+- Runs on: Windows, macOS, Linux
+
+## Typewright
+
+Typewright is a free, open source typing trainer that runs on your own computer. Import a book, a documentation page or code, and practice typing it with the structure intact.
+
+- [Details](https://bencoden.com/typewright/)
+- Status: in development, no release yet
+- [Source](https://github.com/BenCoden/typewright)
+- [README](https://raw.githubusercontent.com/BenCoden/typewright/master/README.md)
+- Runs on: Windows, macOS, Linux

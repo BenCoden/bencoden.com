@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Notes &amp; Map: sticky notes and a code map for VS Code</title>
+<meta name="description" content="A free VS Code extension with sticky notes for your code, a map of the classes and methods in the open file, and a list of Git changes to review.">
+<link rel="canonical" href="https://bencoden.com/code-notes-map/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BenCoden">
+<meta property="og:title" content="Code Notes &amp; Map: sticky notes and a code map for VS Code">
+<meta property="og:description" content="A free VS Code extension with sticky notes for your code, a map of the classes and methods in the open file, and a list of Git changes to review.">
+<meta property="og:url" content="https://bencoden.com/code-notes-map/">
+<meta property="og:image" content="https://bencoden.com/images/og-code-notes-map.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bencoden.com/code-notes-map/#app",
+   "name": "Code Notes & Map",
+   "description": "A free VS Code extension with sticky notes for your code, a map of the classes and methods in the open file, and a list of Git changes to review.",
+   "url": "https://bencoden.com/code-notes-map/",
+   "applicationCategory": "DeveloperApplication",
+   "operatingSystem": "Windows, macOS, Linux",
+   "image": "https://bencoden.com/images/og-code-notes-map.png",
+   "license": "https://opensource.org/license/mit",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://bencoden.com/#ben"
+   },
+   "sameAs": [
+    "https://github.com/BenCoden/code-notes-map",
+    "https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map"
+   ],
+   "softwareRequirements": "Visual Studio Code 1.95 or newer",
+   "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map",
+   "screenshot": [
+    "https://bencoden.com/images/code-notes-map-dark.webp",
+    "https://bencoden.com/images/code-notes-map-light.webp"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bencoden.com/#ben",
+   "name": "Ben Fillipucci",
+   "alternateName": "BenCoden",
+   "url": "https://bencoden.com/",
+   "sameAs": [
+    "https://github.com/BenCoden",
+    "https://www.linkedin.com/in/bfillipucci",
+    "https://marketplace.visualstudio.com/publishers/bencoden"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BenCoden",
+     "item": "https://bencoden.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Code Notes & Map",
+     "item": "https://bencoden.com/code-notes-map/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page">
+<div class="wrap">
+  <header>
+    <p class="handle"><a href="/">bencoden.com</a></p>
+    <h1><img src="/code-notes-map-icon.png" alt="" width="56" height="56">Code Notes &amp; Map</h1>
+    <p class="lede">Code Notes &amp; Map is a free, open source VS Code extension that pins sticky notes to your code, shows the classes and methods in the open file as a map, and helps you review what changed in Git.</p>
+    <div class="links">
+      <a href="https://marketplace.visualstudio.com/items?itemName=bencoden.code-notes-map">Install from the Marketplace</a>
+      <a href="https://github.com/BenCoden/code-notes-map">Source on GitHub</a>
+      <a href="https://github.com/BenCoden/code-notes-map/blob/main/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/BenCoden/code-notes-map/issues">Report a problem</a>
+    </div>
+  </header>
+
+  <main>
+    <section aria-label="Screenshots">
+      <figure class="shot"><a href="/images/code-notes-map-dark.webp"><img src="/images/code-notes-map-dark.webp" width="1280" height="796" alt="The side panel with the map, two sticky notes and the changed files, next to C# code with colored methods and highlights"></a><figcaption>The map, notes and Git changes next to the code</figcaption></figure>
+      <figure class="shot"><a href="/images/code-notes-map-light.webp"><img src="/images/code-notes-map-light.webp" width="1280" height="796" alt="The same side panel and code in a light theme" loading="lazy"></a><figcaption>The same file in a light theme</figcaption></figure>
+    </section>
+
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Notes on a method, a line, a file or the whole project, with search</li>
+        <li>Notes, colors and highlights follow the code as you edit, and your source files are never changed</li>
+        <li>A map of types and members with their parameters, grouped by <code>#region</code> in C#</li>
+        <li>Hover over a C# member on the map to read its comments</li>
+        <li>Colors for methods, files and folders</li>
+        <li>Review Git changes file by file or line by line, and mark what you have checked</li>
+        <li>Take back a change from the panel, with undo</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <p>In VS Code, open the Extensions view, search for <strong>Code Notes &amp; Map</strong> by BenCoden and click Install. It is a pre-release for now. Or run this:</p>
+      <pre>code --install-extension bencoden.code-notes-map --pre-release</pre>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <h3>How do I add notes to code without changing the file?</h3>
+      <p>Right-click in the editor and choose Add Note. The note is kept by VS Code on your computer, not in the file, and it stays with the code as you edit.</p>
+      <h3>How is the map different from the built-in Outline?</h3>
+      <p>The map also shows colors, notes, C# regions and comments on hover, and it sits in one panel with your notes and Git changes.</p>
+      <h3>Which languages does the map support?</h3>
+      <p>Any language with a VS Code extension that reports its symbols, such as C# or XML. Regions and comments on hover are for C# only.</p>
+      <h3>Can I share my notes with someone else?</h3>
+      <p>Not automatically. You can export them to a file and import that file on another computer.</p>
+      <h3>Does it send my code anywhere?</h3>
+      <p>No. It makes no network requests, and there is no account and no telemetry.</p>
+    </section>
+
+    <section>
+      <h2>Other projects</h2>
+      <div class="other">
+        <a href="/markdown-read-aloud/">Markdown Read Aloud</a>
+        <a href="/code-tasks/">Code Tasks</a>
+        <a href="/typewright/">Typewright</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><a href="/">All projects</a></span>
+    <span><a href="https://buymeacoffee.com/bencoden">Buy me a coffee</a> · <a href="https://github.com/sponsors/BenCoden">Sponsor</a> · <a href="https://github.com/BenCoden">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
