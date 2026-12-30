@@ -177,3 +177,4 @@ footer a { color: inherit; }
 .page h3 { font-size: 16px; font-weight: 600; margin: 20px 0 4px; }
 .page pre { overflow-x: auto; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font: 400 14px/1.6 var(--mono); }
 .other { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.shot.tall img { max-width: 420px; }
