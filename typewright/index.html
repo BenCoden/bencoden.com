@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typewright: typing practice with your own books and code</title>
+<meta name="description" content="A free, self-hosted typing trainer for books you own. Import EPUB, PDF, Markdown, HTML or text and practice on real prose and code, with speed and accuracy.">
+<link rel="canonical" href="https://bencoden.com/typewright/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BenCoden">
+<meta property="og:title" content="Typewright: typing practice with your own books and code">
+<meta property="og:description" content="A free, self-hosted typing trainer for books you own. Import EPUB, PDF, Markdown, HTML or text and practice on real prose and code, with speed and accuracy.">
+<meta property="og:url" content="https://bencoden.com/typewright/">
+<meta property="og:image" content="https://bencoden.com/images/og-typewright.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bencoden.com/typewright/#app",
+   "name": "Typewright",
+   "description": "A free, self-hosted typing trainer for books you own. Import EPUB, PDF, Markdown, HTML or text and practice on real prose and code, with speed and accuracy.",
+   "url": "https://bencoden.com/typewright/",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Windows, macOS, Linux",
+   "image": "https://bencoden.com/images/og-typewright.png",
+   "license": "https://opensource.org/license/apache-2-0",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://bencoden.com/#ben"
+   },
+   "sameAs": [
+    "https://github.com/BenCoden/typewright"
+   ],
+   "screenshot": [
+    "https://bencoden.com/images/typewright-typing.webp",
+    "https://bencoden.com/images/typewright-library.webp",
+    "https://bencoden.com/images/typewright-stats.webp"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bencoden.com/#ben",
+   "name": "Ben Fillipucci",
+   "alternateName": "BenCoden",
+   "url": "https://bencoden.com/",
+   "sameAs": [
+    "https://github.com/BenCoden",
+    "https://www.linkedin.com/in/bfillipucci",
+    "https://marketplace.visualstudio.com/publishers/bencoden"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BenCoden",
+     "item": "https://bencoden.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Typewright",
+     "item": "https://bencoden.com/typewright/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page">
+<div class="wrap">
+  <header>
+    <p class="handle"><a href="/">bencoden.com</a></p>
+    <h1><img src="/typewright-icon.svg" alt="" width="56" height="56">Typewright</h1>
+    <p class="lede">Typewright is a free, open source typing trainer that runs on your own computer. Import a book, a documentation page or code, and practice typing it with the structure intact.</p>
+    <div class="links">
+      <a href="https://github.com/BenCoden/typewright">Source on GitHub</a>
+      <a href="https://github.com/BenCoden/typewright/blob/master/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/BenCoden/typewright/issues">Report a problem</a>
+    </div>
+  </header>
+
+  <main>
+    <section aria-label="Screenshots">
+      <figure class="shot"><a href="/images/typewright-typing.webp"><img src="/images/typewright-typing.webp" width="1800" height="1080" alt="Typing a C# listing from a book. A wrong key is marked in red, and the rest of the code is still gray"></a><figcaption>Typing a code listing from a book</figcaption></figure>
+      <figure class="shot"><a href="/images/typewright-library.webp"><img src="/images/typewright-library.webp" width="1800" height="675" alt="The library with three books and how much of each has been typed" loading="lazy"></a><figcaption>The library</figcaption></figure>
+      <figure class="shot"><a href="/images/typewright-stats.webp"><img src="/images/typewright-stats.webp" width="1800" height="1572" alt="The progress page with average speed, accuracy, a chart of the last 14 active days and the characters missed most" loading="lazy"></a><figcaption>Speed, accuracy and the characters you miss most</figcaption></figure>
+    </section>
+
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Imports EPUB, PDF, Markdown, HTML and plain text</li>
+        <li>Imports documentation pages and wikis from a link, with their table of contents</li>
+        <li>Code listings are typed exactly, with indentation and line breaks</li>
+        <li>Figures are shown where they belong in the text</li>
+        <li>Words per minute, accuracy for each character, and progress for each book</li>
+        <li>No account, no sync and no telemetry</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Run it</h2>
+      <p>Get the <a href="https://github.com/BenCoden/typewright">source from GitHub</a>, then start it with Docker and open <code>http://localhost:5000</code>:</p>
+      <pre>docker compose up -d --build</pre>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <h3>Can I practice typing with my own books?</h3>
+      <p>Yes. Import a book you own, without copy protection, as an EPUB, PDF, Markdown, HTML or text file. EPUB gives the best result.</p>
+      <h3>Can I practice typing code?</h3>
+      <p>Yes. Code listings keep their indentation, braces and line breaks, and you type them exactly.</p>
+      <h3>Is there a release to install?</h3>
+      <p>Not yet. It is in development. You can run it now from the source with Docker, or with Node.js 24 or newer.</p>
+      <h3>Where is my data kept?</h3>
+      <p>On your own computer. The app only goes online when you import something from a link.</p>
+    </section>
+
+    <section>
+      <h2>Other projects</h2>
+      <div class="other">
+        <a href="/markdown-read-aloud/">Markdown Read Aloud</a>
+        <a href="/code-tasks/">Code Tasks</a>
+        <a href="/code-notes-map/">Code Notes &amp; Map</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><a href="/">All projects</a></span>
+    <span><a href="https://buymeacoffee.com/bencoden">Buy me a coffee</a> · <a href="https://github.com/sponsors/BenCoden">Sponsor</a> · <a href="https://github.com/BenCoden">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>

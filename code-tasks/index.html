@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code Tasks: TODO and FIXME comments as a task tree in VS Code</title>
+<meta name="description" content="A free VS Code extension that finds TODO, FIXME, BUG, HACK and NOTE comments and lists them in a tree with owners, priority, age and filters.">
+<link rel="canonical" href="https://bencoden.com/code-tasks/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BenCoden">
+<meta property="og:title" content="Code Tasks: TODO and FIXME comments as a task tree in VS Code">
+<meta property="og:description" content="A free VS Code extension that finds TODO, FIXME, BUG, HACK and NOTE comments and lists them in a tree with owners, priority, age and filters.">
+<meta property="og:url" content="https://bencoden.com/code-tasks/">
+<meta property="og:image" content="https://bencoden.com/images/og-code-tasks.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://bencoden.com/code-tasks/#app",
+   "name": "Code Tasks",
+   "description": "A free VS Code extension that finds TODO, FIXME, BUG, HACK and NOTE comments and lists them in a tree with owners, priority, age and filters.",
+   "url": "https://bencoden.com/code-tasks/",
+   "applicationCategory": "DeveloperApplication",
+   "operatingSystem": "Windows, macOS, Linux",
+   "image": "https://bencoden.com/images/og-code-tasks.png",
+   "license": "https://opensource.org/license/mit",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://bencoden.com/#ben"
+   },
+   "sameAs": [
+    "https://github.com/BenCoden/code-tasks",
+    "https://marketplace.visualstudio.com/items?itemName=bencoden.code-tasks"
+   ],
+   "softwareRequirements": "Visual Studio Code 1.95 or newer",
+   "downloadUrl": "https://marketplace.visualstudio.com/items?itemName=bencoden.code-tasks"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bencoden.com/#ben",
+   "name": "Ben Fillipucci",
+   "alternateName": "BenCoden",
+   "url": "https://bencoden.com/",
+   "sameAs": [
+    "https://github.com/BenCoden",
+    "https://www.linkedin.com/in/bfillipucci",
+    "https://marketplace.visualstudio.com/publishers/bencoden"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "BenCoden",
+     "item": "https://bencoden.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Code Tasks",
+     "item": "https://bencoden.com/code-tasks/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body class="page">
+<div class="wrap">
+  <header>
+    <p class="handle"><a href="/">bencoden.com</a></p>
+    <h1><img src="/code-tasks-icon.png" alt="" width="56" height="56">Code Tasks</h1>
+    <p class="lede">Code Tasks is a free, open source VS Code extension that finds TODO, FIXME, BUG, HACK and NOTE comments and Markdown checkboxes in your workspace, lists them in a tree and highlights them in the editor.</p>
+    <div class="links">
+      <a href="https://marketplace.visualstudio.com/items?itemName=bencoden.code-tasks">Install from the Marketplace</a>
+      <a href="https://github.com/BenCoden/code-tasks">Source on GitHub</a>
+      <a href="https://github.com/BenCoden/code-tasks/blob/master/ROADMAP.md">Roadmap</a>
+      <a href="https://github.com/BenCoden/code-tasks/issues">Report a problem</a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>View tasks by folder, project, file, tag or owner, or as a flat list</li>
+        <li>Assign an owner in the comment itself, such as <code>TODO(OwnerA)</code>, and show only your own tasks</li>
+        <li>Mark urgent tasks with <code>TODO!</code> or P1 to P3 to sort them to the top</li>
+        <li>See who wrote a task and when, and sort by oldest</li>
+        <li>Tasks you added on the current branch are marked as new</li>
+        <li>Show only the projects in a .NET solution: .sln, .slnx or .slnf</li>
+        <li>Filter by tag, owner, project, file type and text</li>
+        <li>Export to Markdown or JSON</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Install</h2>
+      <p>In VS Code, open the Extensions view, search for <strong>Code Tasks</strong> by BenCoden and click Install. It is a pre-release for now. Or run this:</p>
+      <pre>code --install-extension bencoden.code-tasks --pre-release</pre>
+    </section>
+
+    <section>
+      <h2>Questions</h2>
+      <h3>How do I list all TODO comments in VS Code?</h3>
+      <p>Install Code Tasks and click its icon in the activity bar. It looks through the workspace and shows every tagged comment in a tree. Click one to go to its line.</p>
+      <h3>Which languages does it work with?</h3>
+      <p>Any language whose comments start with //, /*, #, ; or &lt;!--, such as C#, TypeScript, Python, PowerShell, YAML, HTML and Markdown. You can change the pattern in the settings to cover others.</p>
+      <h3>Can I add my own tags?</h3>
+      <p>Yes. Add them to the setting <code>codeTasks.tags</code>, and give each one its own color and icon.</p>
+      <h3>Does it send my code anywhere?</h3>
+      <p>No. It makes no network requests, and there is no account and no telemetry.</p>
+      <h3>Is it free?</h3>
+      <p>Yes. It is free and open source under the MIT license.</p>
+    </section>
+
+    <section>
+      <h2>Other projects</h2>
+      <div class="other">
+        <a href="/markdown-read-aloud/">Markdown Read Aloud</a>
+        <a href="/code-notes-map/">Code Notes &amp; Map</a>
+        <a href="/typewright/">Typewright</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span><a href="/">All projects</a></span>
+    <span><a href="https://buymeacoffee.com/bencoden">Buy me a coffee</a> · <a href="https://github.com/sponsors/BenCoden">Sponsor</a> · <a href="https://github.com/BenCoden">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
