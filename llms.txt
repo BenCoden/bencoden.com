@@ -2,14 +2,14 @@
 
 > Free, open source developer tools by Ben Fillipucci: three VS Code extensions and a self-hosted typing trainer.
 
-## Markdown Read Aloud
+## AI Markdown & Code Reader
 
-Markdown Read Aloud is a free, open source VS Code extension that reads Markdown aloud. Click any paragraph and it reads from there to the end. It also turns C# and XML code blocks into plain English.
+AI Markdown & Code Reader is a free, open source VS Code extension that reads Markdown aloud. Click any paragraph and it reads from there to the end. It also turns C# and XML code blocks into plain English.
 
-- [Details](https://bencoden.com/markdown-read-aloud/)
+- [Details](https://bencoden.com/ai-markdown-code-reader/)
 - [Install from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown): extension ID `bencoden.text-to-speech-for-markdown`, pre-release
-- [Source](https://github.com/BenCoden/markdown-read-aloud)
-- [README](https://raw.githubusercontent.com/BenCoden/markdown-read-aloud/main/README.md)
+- [Source](https://github.com/BenCoden/ai-markdown-code-reader)
+- [README](https://raw.githubusercontent.com/BenCoden/ai-markdown-code-reader/main/README.md)
 - Runs on: Windows
 
 ## Code Tasks
